@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#080808">
+<title>NOIR — Modern Wardrobe</title>
+<meta name="description" content="NOIR — considered fashion for him, her and everyone.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="announcement">COMPLIMENTARY SHIPPING ON ORDERS OVER ₹1,999 <span>✦</span> THE NOIR WARDROBE — NEW SEASON</div>
+<header class="header"><a class="logo" href="#">NOIR<span>.</span></a><nav><a href="#shop">Shop all</a><a href="#shop" data-nav="Men">Men</a><a href="#shop" data-nav="Women">Women</a><a href="#story">Our story</a></nav><div class="actions"><button id="searchJump" aria-label="Search">⌕</button><button class="bag" id="openCart">BAG <b id="count">0</b></button><button class="menu" id="menu">☰</button></div></header>
+<main>
+<section class="hero"><div class="hero-copy"><p class="eyebrow">THE NEW WARDROBE — DROP 01</p><h1>Wear your<br><em>own story.</em></h1><p class="intro">Modern essentials. Effortless silhouettes. Pieces that move with you, from everyday moments to after-hours plans.</p><a class="cta" href="#shop">SHOP THE COLLECTION <span>↗</span></a><p class="micro">MEN / WOMEN / EVERYDAY</p></div><div class="hero-visual"><div class="hero-label">NOIR STUDIO<br><strong>COLLECTION 001</strong></div><div class="figure figure-back"></div><div class="figure figure-front"></div><div class="hero-stamp">N<br><small>EST. MMXXVI</small></div><div class="hero-bottom">FORM FOLLOWS FEELING <span>01 — 04</span></div></div></section>
+<div class="ticker">DRESS LIKE YOU MEAN IT <i>✳</i> EVERYDAY, ELEVATED <i>✳</i> FIND YOUR FORM <i>✳</i> DRESS LIKE YOU MEAN IT <i>✳</i></div>
+<section class="shop" id="shop"><div class="section-head"><div><p class="eyebrow">CURATED FOR YOUR ROTATION</p><h2>The latest <em>edit.</em></h2></div><p class="muted">Thoughtful fits. Easy layers.<br>Your next favourite starts here.</p></div>
+<div class="toolbar"><div class="filters" id="filters"><button class="active" data-filter="All">All pieces</button><button data-filter="Men">Men</button><button data-filter="Women">Women</button><button data-filter="Unisex">Unisex</button><button data-filter="Accessories">Accessories</button></div><label class="search"><span>⌕</span><input id="search" placeholder="Search the collection..." type="search"></label></div>
+<div class="grid" id="products"></div><p class="empty" id="empty" hidden>No pieces found. Try another search.</p></section>
+<section class="campaign"><div class="campaign-art"><span>THE NOIR<br>UNIFORM</span><b>01 / 26</b></div><div class="campaign-copy"><p class="eyebrow">BUILT AROUND YOU</p><h2>Good style.<br><em>No noise.</em></h2><p class="muted">A wardrobe of versatile staples, considered details and confident fits. Find the pieces that feel like you.</p><a class="underlink" href="#shop">EXPLORE NOIR <span>↗</span></a></div></section>
+<section class="newsletter"><p class="eyebrow">THE NOIR NOTE</p><h2>Stay in the <em>loop.</em></h2><p class="muted">First looks, fresh drops and a little inspiration for your everyday.</p><form id="newsletter"><input type="email" required placeholder="Your email address"><button>JOIN US ↗</button></form><small id="newsMsg">No spam. Just good things.</small></section>
+</main>
+<footer id="story"><div class="foot-top"><a class="logo" href="#">NOIR<span>.</span></a><p>Modern wardrobe.<br>Made for real life.</p><div><a href="#shop">Shop</a><a href="mailto:hello@example.com">Contact</a><a href="#story">Our story</a></div></div><div class="foot-bottom"><span>© 2026 NOIR STUDIO</span><span>MADE TO BE WORN</span><a href="#">BACK TO TOP ↑</a></div></footer>
+<div class="shade" id="shade"></div><aside class="drawer" id="drawer"><div class="drawer-head"><div><p class="eyebrow">YOUR SELECTION</p><h2>Your bag <small id="bagCount">(0)</small></h2></div><button id="closeCart">×</button></div><div class="cart-lines" id="cartLines"></div><div class="drawer-foot"><div class="total"><span>Subtotal</span><b id="subtotal">₹0</b></div><p class="muted">Shipping calculated at checkout.</p><button class="checkout" id="checkout">CONTINUE TO CHECKOUT ↗</button><small>Demo store — payment is not connected.</small></div></aside><div class="toast" id="toast"></div>
+<script src="script.js"></script>
+</body></html>
